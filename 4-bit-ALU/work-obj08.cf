@@ -1,0 +1,7 @@
+v 4
+file . "alu_tb.vhd" "8a219cada9383fffac45b0acb19178fcb61e9463" "20261205190944.019":
+  entity alu_tb at 1( 0) + 0 on 13;
+  architecture test of alu_tb at 8( 107) + 0 on 14;
+file . "alu.vhd" "f853af0337352dc25b1c816eaafdc7a38cbfb009" "20261205190913.827":
+  entity alu at 1( 0) + 0 on 11;
+  architecture behavioral of alu at 14( 328) + 0 on 12;
